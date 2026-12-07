@@ -1,3 +1,4 @@
 <resources>
-    <string name="app_name">uas-kel3</string>
+    <string name="app_name">Warung Unslop</string>
+    <string name="app_tagline">Sarapan siap saji, dicatat rapi.</string>
 </resources>
