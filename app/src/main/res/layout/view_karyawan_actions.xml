@@ -1,0 +1,47 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Pintasan kelola karyawan di atas list. -->
+<GridLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:columnCount="3"
+    android:paddingStart="12dp"
+    android:paddingEnd="12dp"
+    android:paddingBottom="8dp">
+
+    <com.google.android.material.button.MaterialButton
+        android:id="@+id/btnQr"
+        style="@style/Widget.Uaskel3.Action"
+        android:text="QR Absen"
+        app:icon="@drawable/ic_qr" />
+
+    <com.google.android.material.button.MaterialButton
+        android:id="@+id/btnPersetujuan"
+        style="@style/Widget.Uaskel3.Action"
+        android:text="Pendaftar"
+        app:icon="@drawable/ic_person_add" />
+
+    <com.google.android.material.button.MaterialButton
+        android:id="@+id/btnIzin"
+        style="@style/Widget.Uaskel3.Action"
+        android:text="Izin/Sakit"
+        app:icon="@drawable/ic_assignment" />
+
+    <com.google.android.material.button.MaterialButton
+        android:id="@+id/btnJadwal"
+        style="@style/Widget.Uaskel3.Action"
+        android:text="Jadwal"
+        app:icon="@drawable/ic_event" />
+
+    <com.google.android.material.button.MaterialButton
+        android:id="@+id/btnShift"
+        style="@style/Widget.Uaskel3.Action"
+        android:text="Shift"
+        app:icon="@drawable/ic_clock" />
+
+    <com.google.android.material.button.MaterialButton
+        android:id="@+id/btnPayroll"
+        style="@style/Widget.Uaskel3.Action"
+        android:text="Payroll"
+        app:icon="@drawable/ic_money" />
+</GridLayout>
